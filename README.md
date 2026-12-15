@@ -27,6 +27,7 @@ Flutter · Dart · Supabase · Next.js · Node.js · Hive Blockchain · Firebase
 | 🥇 1st | XposedOrNot – Formidium × BITS Pilani |
 | 🥇 1st | Hedera Pre-Hack |
 | 🥇 1st Aptos Track | Formidium DevFest 4.0 |
+| 🥈 2nd | [HackaThoni 2026](https://github.com/arice77/hackathoni-companion) – Voice & Language track (Malayalam voice companion, Sarvam AI) |
 | 🥈 2nd | Chipp AI |
 | 🥈 2nd | Hack With Delhi Web3 |
 | 🥈 2nd | Build With Delhi Web3 |
