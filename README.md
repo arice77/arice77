@@ -11,7 +11,7 @@ I build whole products with a team of AI agents, and the checks that keep them h
 
 **[Pipe Support Design](https://github.com/arice77/pipe-support-design)**: turns a plain piping drawing into a support layout an engineer can check and sign. AI reads the drawing; tested code does every calculation. Blind agents and an independent solver check the results: 0 errors across 275 checks.
 
-**[HackaThoni Companion](https://github.com/arice77/hackathoni-companion)**: a voice helper that shows people who struggle with computers where to click, in Malayalam, Hindi, Kannada or English. Built in 25 hours with an agent team: 199 commits, 252 tests, 2nd place. [Demo](https://www.youtube.com/watch?v=YsxJdO9J-Xs)
+**[HackaThoni Companion](https://github.com/arice77/hackathoni-companion)**: a voice helper that shows people who struggle with computers where to click, in Malayalam, Hindi, Kannada or English. Built in 25 hours with an agent team and 252 tests behind it. Works live on Gmail, YouTube and local sites. 2nd place. [Demo](https://www.youtube.com/watch?v=YsxJdO9J-Xs)
 
 **[Travelo](https://github.com/arice77/travelo)**: a travel blogging app where readers pay writers directly. I founded it, raised ₹1L+ and sold it to WorldMapPin, where I now build their iOS and Android app: the post composer, HiveAuth sign-in, and TestFlight and APK releases from CI.
 
