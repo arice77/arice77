@@ -13,11 +13,9 @@ I build whole products with a team of AI agents, and the checks that keep them h
 
 **[HackaThoni Companion](https://github.com/arice77/hackathoni-companion)**: a voice helper that shows people who struggle with computers where to click, in Malayalam, Hindi, Kannada or English. Built in 25 hours with an agent team: 199 commits, 252 tests, 2nd place. [Demo](https://www.youtube.com/watch?v=YsxJdO9J-Xs)
 
-**[Travelo](https://github.com/arice77/travelo)**: a travel blogging app where readers pay writers directly. I founded it, raised ₹1L+ and sold it to WorldMapPin.
+**[Travelo](https://github.com/arice77/travelo)**: a travel blogging app where readers pay writers directly. I founded it, raised ₹1L+ and sold it to WorldMapPin, where I now build their iOS and Android app: the post composer, HiveAuth sign-in, and TestFlight and APK releases from CI.
 
 **[ProofPost](https://github.com/arice77/proofpost)**: publish text and prove later that nobody changed it. [Try it](https://gl-umber.vercel.app)
-
-Also: 10 merged PRs to [WorldMapPin's web app](https://github.com/WorldMapPin/frontend-v2/pulls?q=is%3Apr+author%3Aarice77+is%3Amerged) · a fix merged into [freeCodeCamp's mobile app](https://github.com/freeCodeCamp/mobile/pull/1095)
 
 ## How I work
 
